@@ -12,4 +12,9 @@ M.S. Statistics student at the University of Washington (B.S. Mathematics, Tsing
 
 - **[branching-dialogue](https://github.com/Billyzhao007/branching-dialogue)**: a headless TypeScript library that models multi-turn dialogues as forkable DAGs with ancestor-only context, plus binary-search localization of the first failing turn, with synthetic ground-truth evals.
 - **[Conversation-as-Experiment](https://github.com/Billyzhao007/Conversation-as-Experiment)**: the Next.js workbench prototype behind it.
-- **AgentCompany user-intervention research**: a benchmark mode for a multi-agent collaboration prototype, with 10 versioned tasks, 5 human-intervention policies, frozen session snapshots, judge/rubric/process scoring and version-delta dashboards ([my branch](https://github.com/ggfffffff/AgentCompany/tree/feature/user-intervention-research) on a collaborator's repo).
+- **[agent-company-research](https://github.com/Billyzhao007/agent-company-research)**: a benchmark harness for human intervention in multi-agent LLM teams, built on a collaborator's prototype. It has 10 versioned tasks, 5 intervention policies, frozen session snapshots, judge/rubric/process scoring and version-delta dashboards.
+- **[research-harness-bench](https://github.com/Billyzhao007/research-harness-bench)**: a factorial benchmark of agent harnesses on hypothesis branching, evidence synthesis and contradiction detection, with an adversarially hardened rule grader.
+
+#### Vision
+
+- **[cross-video-pose-alignment](https://github.com/Billyzhao007/cross-video-pose-alignment)**: temporal alignment of exercise pose sequences, comparing LSTM, TCN and Transformer aligners with leave-one-subset-out evaluation over 172 video pairs.
